@@ -5,7 +5,8 @@ Text bakalárky nájdete napríklad googlením `liahen maria mrockova`.
 
 # Návody
 
-Návod na inštaláciu (TODO)
+Návod na inštaláciu - [link](https://github.com/trojsten/liahen/wiki/In%C5%A1tal%C3%A1cia)
+
 
 [Workflow](https://github.com/trojsten/liahen/wiki/Workflow), ktorý by sme mali dodržovať pri vývoji
 
