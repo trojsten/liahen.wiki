@@ -1,5 +1,3 @@
-# Inštalácia
-
 ## Prerekvizity
 - postgresql
 
