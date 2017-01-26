@@ -29,5 +29,7 @@
     }
     ```
     todo: upraviť keď Roman rozdelí settingy a pridá podporu .ENV premenných
+1.  (ak máme dump databázy z práve nasadenej liahne, spustíme `python manage.py migrate --fake-initial` 
+    todo: upraviť, keď sa nasadí na server verzia liahne s aktuálnymi verziami appiek)
 1. `python manage.py createsuperuser`
 1. `python manage.py runserver`
